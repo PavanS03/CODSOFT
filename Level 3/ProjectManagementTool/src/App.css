@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef3f3;
+}
+.app {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+h1 {
+  text-align: center;
+  color: #2f6f6f;
+}
+.add-project {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+input {
+  padding: 8px;
+  flex: 1;
+  border: 1px solid #b6d3d3;
+  border-radius: 4px;
+}
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: 1px solid #2f6f6f;
+  background-color: #2f6f6f;
+  color: white;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #245b5b;
+}
+.project {
+  background-color: #ffffff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #d6e4e4;
+}
+
+.project h2 {
+  color: #2f6f6f;
+}
+ul {
+  padding-left: 20px;
+}
