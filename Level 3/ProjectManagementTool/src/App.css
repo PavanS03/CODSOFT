@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #eef3f3;
+  background-color: #effafa;
 }
 .app {
   padding: 20px;
@@ -10,7 +10,7 @@ body {
 }
 h1 {
   text-align: center;
-  color: #2f6f6f;
+  color: #388181;
 }
 .add-project {
   display: flex;
@@ -20,31 +20,31 @@ h1 {
 input {
   padding: 8px;
   flex: 1;
-  border: 1px solid #b6d3d3;
+  border: 1px solid #bfdfdf;
   border-radius: 4px;
 }
 button {
   padding: 8px 12px;
   cursor: pointer;
-  border: 1px solid #2f6f6f;
-  background-color: #2f6f6f;
+  border: 1px solid #327878;
+  background-color: #367b7b;
   color: white;
   border-radius: 4px;
 }
 
 button:hover {
-  background-color: #245b5b;
+  background-color: #285f5f;
 }
 .project {
   background-color: #ffffff;
   padding: 15px;
   margin-bottom: 15px;
   border-radius: 5px;
-  border: 1px solid #d6e4e4;
+  border: 1px solid #e2ebeb;
 }
 
 .project h2 {
-  color: #2f6f6f;
+  color: #2e7272;
 }
 ul {
   padding-left: 20px;
